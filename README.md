@@ -24,7 +24,7 @@
 
 **2+ years in FullStack Developer Web & Mobile Apps and 1+ years in Devops Engineer** building scalable, secure, and high-performance applications.
 
-Bachelor of Computer Science-Informatics graduate degree from USK with a specialization in software engineering.
+Computer Science-Informatics graduate degree from USK with a specialization in software engineering.
 
 
 ---
